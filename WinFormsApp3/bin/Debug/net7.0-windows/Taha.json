@@ -1,0 +1,47 @@
+{
+  "Login": {
+    "username": "Taha",
+    "Password": "6767"
+  },
+  "Rooms": {
+    "Roomed6d9fcf-10fb-4e61-925f-2e435f9df3f6": {
+      "Guid": "ed6d9fcf-10fb-4e61-925f-2e435f9df3f6",
+      "RoomName": "Yasin",
+      "capacity": 12
+    },
+    "Room7657196f-3b80-409f-aa31-9e003a905dc9": {
+      "Guid": "7657196f-3b80-409f-aa31-9e003a905dc9",
+      "RoomName": "Login",
+      "capacity": 9
+    },
+    "Room04e9bcaf-971f-4cd8-8d25-965bb2f15ec7": {
+      "Guid": "04e9bcaf-971f-4cd8-8d25-965bb2f15ec7",
+      "RoomName": "Taha",
+      "capacity": 4
+    },
+    "Room4dffaa37-b7ce-4db6-8004-e410e414b464": {
+      "Guid": "4dffaa37-b7ce-4db6-8004-e410e414b464",
+      "RoomName": "Rashu",
+      "capacity": 8
+    },
+    "Room43e35f64-06e2-4214-9a8a-7ebfc49fc561": {
+      "Guid": "43e35f64-06e2-4214-9a8a-7ebfc49fc561",
+      "RoomName": "Cenda",
+      "capacity": 12
+    }
+  },
+  "patiences": {
+    "patiencec9ff9741-fda4-4d73-bd77-e97d048209b7": {
+      "Guid": "c9ff9741-fda4-4d73-bd77-e97d048209b7",
+      "Name": "Arian",
+      "cause": "hedek",
+      "RoomId": "Yasin"
+    },
+    "patience8c4a248a-4aec-49d4-a801-f1f0bf74a113": {
+      "Guid": "8c4a248a-4aec-49d4-a801-f1f0bf74a113",
+      "Name": "Taha",
+      "cause": "toooth",
+      "RoomId": "8c4a248a-4aec-49d4-a801-f1f0bf74a113"
+    }
+  }
+}
